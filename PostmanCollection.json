@@ -1,0 +1,35 @@
+{
+	"info": {
+		"_postman_id": "081441ae-8f72-4b18-a704-4278bf47efec",
+		"name": "Frontend-Intern-Assignment",
+		"description": "Postman collection for Frontend Developer Intern assignment APIs (Authentication, Profile, CRUD tasks)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "32359209"
+	},
+	"item": [
+		{
+			"name": "Login API",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Register API",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "CRUD",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
